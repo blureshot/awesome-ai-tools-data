@@ -1,0 +1,14 @@
+name: "NatalChat"
+description: "Birth chart calculator with an AI astrologer in English, Russian and Ukrainian. It builds a full natal chart with houses and aspects and answers questions from that chart and current transits. The chart is free; question packs start at $2.99."
+source_url: "https://natalchat.com/en/"
+featured: false
+category:
+  - "religion-spirituality"
+  - "ai-chatbots"
+tags:
+  - "free-plan"
+  - "multilingual"
+collection: "life-personal"
+icon_url: "https://natalchat.com/static/images/apple-touch-icon.png"
+markdown: "## Overview\n\nNatalChat calculates a natal chart from birth date, time and city (tropical zodiac, Placidus houses) with planets, houses, aspects and a chart wheel. The AI astrologer answers questions about love, work and timing using that chart and the current transits rather than a sun sign horoscope. It also has a synastry grid for two people, a Destiny Matrix calculator and a Moon phase calendar.\n\n## Pricing\n\nFree plan: the natal chart, big three explanations, the first sections of the interpretation, synastry grid and one AI answer without signup plus three more after signup. Question packs are one-time: 10 for $2.99, 30 for $6.99 and 100 for $16.99, and they do not expire. A full chart reading is $9.99 once. Premium with unlimited questions is $8.99 a month or $59 a year. Refunds within 7 days under the conditions on the refunds page.\n\n## Links\n\n- Website: <https://natalchat.com/en/>\n- Pricing: <https://natalchat.com/en/pricing/>\n\nListed under Religion & Spirituality, AI Chatbots.\n"
+updated_at: "2026-12-28 12:00"
